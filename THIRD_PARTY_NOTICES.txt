@@ -1,0 +1,7 @@
+Geometry Dash: all rights belong to RobTop Games.
+Original Scratch port by Griffpatch. Original attribution retained here.
+This package does not transfer ownership of the original game or its assets.
+Bundled engine libraries retain their embedded copyright and license notices.
+Menu artwork and interface wording have been changed for this package.
+Music and effects are retained from the source archive attached by the user.
+No ownership claim is made over the original material.
